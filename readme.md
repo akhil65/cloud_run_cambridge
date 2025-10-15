@@ -81,13 +81,3 @@ adk web
 ```
 
 ---
-
-## 💡 Common Troubleshooting
-
-Based on my experience building this, here are solutions to a couple of common issues:
-
-* **Problem:** The agent gives a generic, wrong, or mock answer (e.g., "10:30 AM") for the time.
-    * **Solution:** You likely forgot to **save the `agent.py` file** after adding the real code, or you need to **restart the `adk web` server** to load the changes.
-
-* **Problem:** The program crashes with `ModuleNotFoundError: No module named 'pytz'`.
-    * **Solution:** The required libraries were not installed in your virtual environment. Make sure your venv is active and run `pip install -r requirements.txt`.
