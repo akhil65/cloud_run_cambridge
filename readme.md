@@ -1,4 +1,4 @@
-# Google ADK Time-Telling Agent 🚀
+# Google ADK Time-Telling Agent ⏱️
 
 This repository contains a simple but powerful agent built with Google's Agent Development Kit (ADK). The project was started by following the official [ADK Python getting started guide](https://google.github.io/adk-docs/get-started/python/) and was then extended to tell the **real-time current time** in various cities using a custom, functional tool.
 
